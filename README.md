@@ -3,7 +3,7 @@
 Estudiante de **Ingeniería en Informática** en la Universidad Gastón Dachary · Posadas, Misiones, Argentina.
 
 Interesado en programación estructurada y orientada a objetos, diseño de bases de datos relacionales y sistemas embebidos con Arduino.
-
+ 
 [Sobre mí](#sobre-mí) · [Tecnologías](#tecnologías) · [Contacto](#contacto)
 
 ---
