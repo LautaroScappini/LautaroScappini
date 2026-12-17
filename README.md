@@ -4,7 +4,7 @@ Estudiante de **Ingeniería en Informática** en la Universidad Gastón Dachary 
 
 Interesado en programación estructurada y orientada a objetos, diseño de bases de datos relacionales y sistemas embebidos con Arduino.
 
-[Sobre mí](#sobre-mí) · [Tecnologías](#tecnologías) · [Proyectos](#proyectos) · [Bases de datos](#bases-de-datos) · [Electrónica e IoT](#electrónica-e-iot) · [Contacto](#contacto)
+[Sobre mí](#sobre-mí) · [Tecnologías](#tecnologías) · [Contacto](#contacto)
 
 ---
 
