@@ -22,6 +22,7 @@ Interesado en programación estructurada y orientada a objetos, diseño de bases
 ![C++](https://img.shields.io/badge/C%2B%2B-18181B?style=flat-square)
 ![C](https://img.shields.io/badge/C-18181B?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square)
 ![Arduino](https://img.shields.io/badge/Arduino-18181B?style=flat-square)
 ![Processing](https://img.shields.io/badge/Processing-18181B?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square)
